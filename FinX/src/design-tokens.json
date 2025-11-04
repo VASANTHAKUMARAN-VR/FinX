@@ -1,0 +1,292 @@
+{
+  "project": {
+    "name": "FinX - Bank & NBFC Channel Partners Meet 2026",
+    "version": "1.0.0",
+    "description": "Design tokens for the FinX invitation website",
+    "lastUpdated": "2025-11-04"
+  },
+  "colors": {
+    "brand": {
+      "navy": {
+        "value": "#042A52",
+        "type": "color",
+        "description": "Primary brand color - used for headers, buttons, key text",
+        "usage": ["headers", "primary-buttons", "navigation", "footer-bg"]
+      },
+      "green": {
+        "value": "#2FA044",
+        "type": "color",
+        "description": "Accent brand color - used for CTAs, highlights, badges",
+        "usage": ["accent-buttons", "highlights", "badges", "links"]
+      }
+    },
+    "neutral": {
+      "white": {
+        "value": "#FFFFFF",
+        "type": "color",
+        "description": "Pure white",
+        "usage": ["backgrounds", "cards", "text-on-dark"]
+      },
+      "light-bg": {
+        "value": "#F5F7FA",
+        "type": "color",
+        "description": "Light background for sections",
+        "usage": ["section-backgrounds", "alternating-sections"]
+      },
+      "muted-bg": {
+        "value": "#E6EEF6",
+        "type": "color",
+        "description": "Muted background for cards and subtle elements",
+        "usage": ["card-backgrounds", "badges", "icon-backgrounds"]
+      },
+      "dark-text": {
+        "value": "#1F2937",
+        "type": "color",
+        "description": "Primary text color",
+        "usage": ["body-text", "headings", "paragraphs"]
+      }
+    }
+  },
+  "typography": {
+    "fontFamilies": {
+      "heading": {
+        "value": "Montserrat, system-ui, sans-serif",
+        "type": "fontFamily",
+        "weights": [600, 700, 800],
+        "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=swap"
+      },
+      "body": {
+        "value": "Inter, system-ui, sans-serif",
+        "type": "fontFamily",
+        "weights": [400, 500, 600],
+        "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      }
+    },
+    "fontSizes": {
+      "h1": {
+        "value": "2.5rem",
+        "px": "40px",
+        "lineHeight": "3rem",
+        "lineHeightPx": "48px",
+        "type": "fontSize"
+      },
+      "h2": {
+        "value": "1.75rem",
+        "px": "28px",
+        "lineHeight": "2.25rem",
+        "lineHeightPx": "36px",
+        "type": "fontSize"
+      },
+      "h3": {
+        "value": "1.25rem",
+        "px": "20px",
+        "lineHeight": "1.5rem",
+        "lineHeightPx": "24px",
+        "type": "fontSize"
+      },
+      "body": {
+        "value": "1rem",
+        "px": "16px",
+        "lineHeight": "1.5rem",
+        "lineHeightPx": "24px",
+        "type": "fontSize"
+      },
+      "small": {
+        "value": "0.875rem",
+        "px": "14px",
+        "lineHeight": "1.25rem",
+        "lineHeightPx": "20px",
+        "type": "fontSize"
+      }
+    },
+    "fontWeights": {
+      "heading": {
+        "semibold": 600,
+        "bold": 700,
+        "extrabold": 800
+      },
+      "body": {
+        "normal": 400,
+        "medium": 500,
+        "semibold": 600
+      }
+    }
+  },
+  "spacing": {
+    "scale": {
+      "1": {
+        "value": "4px",
+        "type": "spacing",
+        "rem": "0.25rem"
+      },
+      "2": {
+        "value": "8px",
+        "type": "spacing",
+        "rem": "0.5rem"
+      },
+      "3": {
+        "value": "12px",
+        "type": "spacing",
+        "rem": "0.75rem"
+      },
+      "4": {
+        "value": "16px",
+        "type": "spacing",
+        "rem": "1rem"
+      },
+      "6": {
+        "value": "24px",
+        "type": "spacing",
+        "rem": "1.5rem"
+      },
+      "8": {
+        "value": "32px",
+        "type": "spacing",
+        "rem": "2rem"
+      },
+      "12": {
+        "value": "48px",
+        "type": "spacing",
+        "rem": "3rem"
+      },
+      "16": {
+        "value": "64px",
+        "type": "spacing",
+        "rem": "4rem"
+      }
+    }
+  },
+  "borderRadius": {
+    "card": {
+      "value": "8px",
+      "type": "borderRadius",
+      "usage": ["cards", "images", "containers"]
+    },
+    "button": {
+      "value": "6px",
+      "type": "borderRadius",
+      "usage": ["buttons", "form-inputs", "badges"]
+    }
+  },
+  "shadows": {
+    "card": {
+      "value": "0 8px 20px rgba(4, 42, 82, 0.06)",
+      "type": "boxShadow",
+      "usage": ["cards", "modals"]
+    },
+    "hover": {
+      "value": "0 12px 28px rgba(4, 42, 82, 0.1)",
+      "type": "boxShadow",
+      "usage": ["card-hover", "button-hover"]
+    }
+  },
+  "breakpoints": {
+    "mobile": {
+      "value": "360px",
+      "type": "breakpoint",
+      "description": "Minimum mobile width"
+    },
+    "tablet": {
+      "value": "768px",
+      "type": "breakpoint",
+      "description": "Tablet and up"
+    },
+    "desktop": {
+      "value": "1024px",
+      "type": "breakpoint",
+      "description": "Desktop and up"
+    }
+  },
+  "container": {
+    "mobile": {
+      "width": "100%",
+      "padding": "16px",
+      "description": "Full width with horizontal padding"
+    },
+    "tablet": {
+      "maxWidth": "720px",
+      "margin": "0 auto",
+      "description": "Centered container for tablet"
+    },
+    "desktop": {
+      "maxWidth": "1120px",
+      "margin": "0 auto",
+      "description": "Centered container for desktop"
+    }
+  },
+  "transitions": {
+    "fast": {
+      "duration": "150ms",
+      "easing": "ease-out",
+      "usage": ["button-hover", "opacity-changes"]
+    },
+    "medium": {
+      "duration": "220ms",
+      "easing": "ease-out",
+      "usage": ["card-hover", "transform"]
+    },
+    "slow": {
+      "duration": "250ms",
+      "easing": "ease-out",
+      "usage": ["section-reveal", "modal-fade"]
+    }
+  },
+  "accessibility": {
+    "minTouchTarget": "44px",
+    "minContrastRatio": "4.5:1",
+    "contrastValues": {
+      "navy-on-white": "11.47:1",
+      "green-on-white": "4.53:1",
+      "white-on-navy": "11.47:1",
+      "dark-text-on-white": "12.63:1"
+    }
+  },
+  "components": {
+    "button": {
+      "primary": {
+        "backgroundColor": "#042A52",
+        "color": "#FFFFFF",
+        "borderRadius": "6px",
+        "padding": "12px 24px",
+        "minHeight": "44px",
+        "fontWeight": 600,
+        "hover": {
+          "opacity": 0.9
+        }
+      },
+      "secondary": {
+        "backgroundColor": "transparent",
+        "color": "#042A52",
+        "border": "1px solid #042A52",
+        "borderRadius": "6px",
+        "padding": "12px 24px",
+        "minHeight": "44px",
+        "fontWeight": 600,
+        "hover": {
+          "backgroundColor": "#E6EEF6"
+        }
+      },
+      "ghost": {
+        "backgroundColor": "transparent",
+        "color": "#042A52",
+        "border": "1px solid #E6EEF6",
+        "borderRadius": "6px",
+        "padding": "12px 24px",
+        "minHeight": "44px",
+        "fontWeight": 600,
+        "hover": {
+          "backgroundColor": "#F5F7FA"
+        }
+      }
+    },
+    "card": {
+      "backgroundColor": "#FFFFFF",
+      "borderRadius": "8px",
+      "boxShadow": "0 8px 20px rgba(4, 42, 82, 0.06)",
+      "hover": {
+        "transform": "translateY(-4px)",
+        "boxShadow": "0 12px 28px rgba(4, 42, 82, 0.1)"
+      }
+    }
+  }
+}
